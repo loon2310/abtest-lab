@@ -1,0 +1,4 @@
+My First Git and Github Project.
+I am learning Git and Github.
+My goal is to build statisticalprojects using R programming and Python.
+This is my first Practice file. 
